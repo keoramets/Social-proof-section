@@ -4,7 +4,7 @@
 
 A responsive testimonial layout combining a headline, ratings and customer quotes.
 
-[![Social proof section homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/bf85e342d9e8867324977ae8ba4236f391b25b3c/docs/previews/Social-proof-section.jpg)](https://keoramets.github.io/Social-proof-section/)
+[![Social proof section homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/main/docs/previews/Social-proof-section.jpg)](https://keoramets.github.io/Social-proof-section/)
 
 ## Try it
 
